@@ -1,0 +1,6 @@
+"Field","Type","Null","Key","Default","Extra"
+"id","int","NO","PRI","","auto_increment"
+"title","varchar(255)","NO","","",""
+"author","varchar(255)","NO","","",""
+"publication_year","int","NO","","",""
+"genre","varchar(100)","YES","","",""
